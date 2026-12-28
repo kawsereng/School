@@ -1,63 +1,80 @@
-🩸 Blood_web
+🏫 School - Next.js Project
 
-A Next.js web application developed by MD KAWSER MIA.
+A modern web development practice project built with Next.js.
+
+🌐 Live Demo
+
+View Live Website
 
 👨‍💻 Developer
 
 MD KAWSER MIA
 
+GitHub: @kawsereng
 🚀 Getting Started
 
-First, install the project dependencies:
+Follow these steps to run the project locally.
 
+1. Clone the Repository
+bash
+git clone https://github.com/kawsereng/School.git
+
+2. Go to Project Directory
+bash
+cd School
+
+3. Install Dependencies
 bash
 npm install
 
-
-Run the development server:
-
+4. Run Development Server
 bash
 npm run dev
 
 
-Open http://localhost:3000 with your browser to see the application.
+Open your browser and visit:
+
+http://localhost:3000
 
 🛠️ Technologies Used
 Next.js
 React.js
 JavaScript
 CSS
-📂 Project Structure
+📁 Project Structure
 text
-Blood_web/
-├── app/
-│   ├── page.js
-│   ├── layout.js
-│   └── globals.css
+School/
 ├── public/
+│   └── Image/
+├── src/
+│   └── app/
+├── .gitignore
 ├── package.json
 ├── package-lock.json
-├── next.config.js
+├── next.config.mjs
+├── postcss.config.mjs
 └── README.md
 
 ✏️ Development
 
-You can start editing the application by modifying:
+You can modify the project by editing files inside:
 
 text
-app/page.js
+src/app/
 
 
-The page automatically updates as you edit the file.
+Changes will automatically reflect in the browser during development.
 
-📚 Learn More
+📚 Resources
 Next.js Documentation
-Learn Next.js
 React Documentation
-🌐 Deployment
+Vercel
+🚀 Deployment
 
-The application can be deployed using Vercel.
+This project is deployed on Vercel.
 
-For more information, see the Next.js Deployment Documentation.
+Live Website: https://school-topaz-nine.vercel.app/
 
-Developed with ❤️ by MD KAWSER MIA
+❤️ Acknowledgement
+
+Developed with ❤️ by MD KAWSER MIA.
