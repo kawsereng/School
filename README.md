@@ -11,23 +11,24 @@ View Live Website
 MD KAWSER MIA
 
 GitHub: @kawsereng
+
 🚀 Getting Started
 
 Follow these steps to run the project locally.
 
-1. Clone the Repository
+Clone the Repository
 bash
 git clone https://github.com/kawsereng/School.git
 
-2. Go to Project Directory
+Go to Project Directory
 bash
 cd School
 
-3. Install Dependencies
+Install Dependencies
 bash
 npm install
 
-4. Run Development Server
+Run Development Server
 bash
 npm run dev
 
@@ -55,7 +56,7 @@ School/
 ├── postcss.config.mjs
 └── README.md
 
-✏️ Development
+📝 Development
 
 You can modify the project by editing files inside:
 
@@ -75,6 +76,6 @@ This project is deployed on Vercel.
 
 Live Website: https://school-topaz-nine.vercel.app/
 
-❤️ Acknowledgement
+💖 Acknowledgement
 
 Developed with ❤️ by MD KAWSER MIA.
