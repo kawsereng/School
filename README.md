@@ -2,7 +2,7 @@
 
 A modern web development practice project built with Next.js.
 
-🌐 Live Demo
+🌐 Live Demo : https://school-topaz-nine.vercel.app/
 
 View Live Website
 
@@ -42,6 +42,7 @@ Next.js
 React.js
 JavaScript
 CSS
+
 📁 Project Structure
 text
 School/
